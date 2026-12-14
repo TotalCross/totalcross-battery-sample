@@ -1,0 +1,20 @@
+# Maven and TotalCross build outputs
+target/
+/build/
+/out/
+/install/
+*.class
+*.tcz
+/*.jar
+/*.apk
+/*.aab
+/*.ipa
+
+# Eclipse files generated on Maven import
+/.classpath
+/.project
+/.settings/
+
+# Native Makefile outputs
+/src/main/native/*.o
+/src/main/native/libTCNIUdev.so
